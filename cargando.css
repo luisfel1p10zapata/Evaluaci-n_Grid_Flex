@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0d1117;
+  font-family: cursive;
+  color: #ffffff;
+}
+
+.loader {
+  text-align: center;
+}
+
+.loader h1 {
+  font-family: cursive;
+  font-size: 2rem;
+  color: #3eadee;
+  margin-bottom: 10px;
+}
+
+.loader p {
+  font-family: cursive;
+  font-size: 1rem;
+  color: #cccccc;
+}

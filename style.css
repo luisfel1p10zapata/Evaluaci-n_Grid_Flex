@@ -1,0 +1,466 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+
+body {
+    background-color: rgb(115, 115, 211);
+}
+
+.barra {
+    background-color: rgb(177, 164, 164);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.barra ul {
+    gap: 1rem;
+    display: flex;
+    justify-content: end;
+
+}
+
+.menu a {
+    background-color: rgb(255, 255, 255);
+    border-radius: 1rem;
+    padding: 0.5rem;
+    text-decoration: none;
+    color: black;
+}
+
+.menu a:hover {
+    background-color: rgb(48, 44, 44);
+    color: rgb(255, 255, 255);
+    transition: 0.5s;
+}
+
+ul li {
+    font-size: large;
+    list-style: none;
+
+}
+
+.navegacion {
+    background-color: white;
+
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    align-items: center;
+}
+
+
+.cursos {
+
+
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 3rem;
+}
+
+.cursos h1 {
+    margin-right: 1rem;
+    background-color: white;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 2rem black;
+    border-left: 1rem solid rgb(80, 158, 158);
+    transition: transform 0.3s, filter 0.3s ease;
+
+    text-align: center;
+    grid-column: 2/5;
+    grid-row: 1/1;
+
+}
+
+.cursos h1:hover{
+    transform: scale(1.02);
+}
+
+.titulo h1 {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    font-size: 3rem;
+}
+
+.cursos .Text {
+    background-color: rgb(186, 240, 233);
+    border-radius: 1rem;
+    box-shadow: 0 0 2rem black;
+    border-left: 1rem solid rgb(37, 88, 88);
+    transition: transform 0.3s, filter 0.3s ease;
+    text-align: center;
+    font-size: 1rem;
+    color: rgb(0, 0, 0);
+    padding: 1rem;
+
+    grid-column: 1/1;
+    grid-row: 1/3;
+}
+
+.cursos .Text:hover{
+    transform: scale(1.02);
+}
+
+.cursos .Text a {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 1rem;
+    color: black;
+    text-decoration: none;
+}
+
+.cursos .Text a:hover {
+    background-color: rgb(48, 44, 44);
+    color: white;
+    transition: 0.5s;
+    text-decoration: none;
+}
+
+.img1 img {
+    width: 25%;
+    box-shadow: 0 0 2rem black;
+}
+
+.img2 img {
+    width: 90%;
+    height: 90%;
+    border-radius: 1rem;
+    box-shadow: 0 0 2rem black;
+    transition: transform 0.3s, filter 0.3s ease;
+}
+
+.img2 img:hover{
+    transform: scale(1.02);
+}
+
+.Profes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 4rem;
+}
+
+.profesor {
+    background-color:  rgb(186, 240, 233);
+    border-radius: 1rem;
+    box-shadow: 0 0 2rem black;
+    text-align: center;
+    font-size: 1rem;
+    color: black;
+    padding: 1rem;
+    border-left: 1rem solid rgb(37, 88, 88);
+    transition: transform 0.3s, filter 0.3s ease;
+}
+
+.perfil1{
+    text-align: center;
+    margin-right: 1rem;
+    background-color: white;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 2rem black;
+    border-left: 1rem solid rgb(80, 158, 158);
+    transition: transform 0.3s, filter 0.3s ease;
+}
+
+.profesor:hover{
+    transform: scale(1.02);
+}
+
+.perfil1:hover{
+    transform: scale(1.02);
+}
+
+.Profes .profesor img {
+    width: 50%;
+    height: 80%;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+.Videos {
+    margin: 2rem;
+    text-align: center;
+    margin-right: 1rem;
+    background-color: white;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 2rem black;
+    border-left: 1rem solid rgb(80, 158, 158);
+    transition: transform 0.3s, filter 0.3s ease;
+}
+
+.Videos:hover{
+    transform: scale(1.02);
+}
+
+.Videos iframe{
+    width: 500px;
+    height: 350px;
+    border-radius: 1rem;
+    margin: 3rem;
+    box-shadow: 0 0 2rem black;
+}
+
+.footer {
+  background: #313030;
+  color: #fff;
+  padding: 2.5rem 1.5rem 1.5rem;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  max-width: 75rem;
+  margin: auto;
+}
+
+.footer-logo h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #00d8ff;
+}
+
+.footer-logo p {
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.footer-links h3,
+.footer-contact h3,
+.footer-social h3 {
+  margin-bottom: 0.50rem;
+  color: #8ce2f1;
+  font-size: 1.1rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 5%;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #bbb;
+  transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #00d8ff;
+}
+
+.footer-contact p {
+  font-size: 0.9rem;
+  color: #bbb;
+  margin-bottom: 5px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a img {
+  width: 1.5rem;
+  height: 1.5rem;
+  filter: invert(100%);
+  transition: transform 0.3s, filter 0.3s ease;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 0.10rem solid white;
+  padding-top: 1rem;
+}
+
+.footer-bottom p {
+  font-size: 0.85rem;
+  color: #ffffff;
+}
+
+/* Tablets (pantallas medianas hasta 1024px) */
+@media (max-width: 1024px) {
+
+  body{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navegacion {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .barra .menu{
+    gap: 2rem;
+  }
+
+  .titulo h1 {
+    font-size: 2.2rem;
+  }
+
+  .cursos {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2rem;
+  }
+
+    .cursos h1 {
+    grid-column: 1/-1;
+    width: 100%;
+  }
+
+  .cursos .Text {
+    padding: 2rem;
+    margin-top:5rem;
+    grid-column: 1/-1;
+  }
+
+  .Profes {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    width: 100%;
+  }
+
+  .perfil1{
+    width: 100%;
+  }
+
+  .Videos iframe {
+    width: 100%;
+    height: 300px;
+    margin: 1rem 0;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1.5rem;
+  }
+
+}
+
+/* Móviles (pantallas pequeñas hasta 768px) */
+@media (max-width: 768px) {
+
+    body{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .barra ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .titulo h1 {
+    font-size: 1.8rem;
+  }
+
+  .cursos {
+    grid-template-columns: 1fr;
+  }
+
+  .cursos h1 {
+    grid-column: 1/-1;
+    width: 100%;
+  }
+
+  .cursos .Text {
+    margin-top:5rem;
+    grid-column: 1/-1;
+  }
+
+  .Profes {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .Videos iframe {
+    width: 100%;
+    height: 250px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+/* Pantallas muy pequeñas (hasta 480px) */
+@media (max-width: 480px) {
+
+    body{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .titulo h1 {
+    font-size: 1.5rem;
+    padding: 10px;
+  }
+
+  .img1 img {
+    width: 50%;
+  }
+
+  .cursos {
+    gap: 2rem;
+  }
+
+  .cursos h1 {
+    font-size: 1rem;
+    width: 100%;
+  }
+
+  .cursos .Text {
+    padding: 2rem;
+    margin-top: 4rem;
+    font-size: 0.9rem;
+  }
+
+  .Profes .profesor img {
+    width: 70%;
+    height: auto;
+  }
+
+  .Videos iframe {
+    height: 200px;
+  }
+
+  .footer-logo h2 {
+    font-size: 1.5rem;
+  }
+
+  .footer-bottom p {
+    font-size: 0.75rem;
+  }
+}
+
